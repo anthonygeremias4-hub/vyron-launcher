@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anthonygeremias4-hub.github.io/vyron-launcher/sitemap.xml
